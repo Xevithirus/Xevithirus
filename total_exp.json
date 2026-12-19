@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "total_exp": 466,
-  "last_scraped": 117,
+  "total_exp": 473,
+  "last_scraped": 124,
   "yearly_contributions": {
     "2021": 1,
     "2022": 0,
     "2023": 2,
     "2024": 269,
     "2025": 77,
-    "2026": 117
+    "2026": 124
   },
-  "updated_at": "2026-12-18T16:35:17.769365Z"
+  "updated_at": "2026-12-19T15:39:42.338483Z"
 }
